@@ -7,11 +7,11 @@
 // the member unless they choose otherwise first, and adding twice adds
 // nothing twice.
 
-import { Controller, Phrase, Themes } from "./gd_chime/gd_chime.js?v=1b12564e81ef";
-import { heading, notice, problem } from "./parts.js?v=1b12564e81ef";
-import { ACTION } from "./look/look.js?v=1b12564e81ef";
-import { AUDIENCES } from "./weave.js?v=1b12564e81ef";
-import { parseSpan } from "./when.js?v=1b12564e81ef";
+import { Controller, Phrase, Themes } from "./gd_chime/gd_chime.js?v=2571670b7e3b";
+import { heading, notice, problem } from "./parts.js?v=2571670b7e3b";
+import { ACTION } from "./look/look.js?v=2571670b7e3b";
+import { AUDIENCES } from "./weave.js?v=2571670b7e3b";
+import { parseSpan } from "./when.js?v=2571670b7e3b";
 
 export const IMPORT = "import";
 

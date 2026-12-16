@@ -18,16 +18,16 @@ export function keptTextSize() {
   try { return Number(localStorage.getItem(TEXT_KEPT)) || 1; } catch { return 1; }
 }
 
-import { Controller, Phrase, Themes } from "./gd_chime/gd_chime.js?v=1b12564e81ef";
-import { few, heading, notice, problem } from "./parts.js?v=1b12564e81ef";
-import { AUDIENCES, CARD_PARTS, Weave, withKind, withoutKind } from "./weave.js?v=1b12564e81ef";
-import { dotOf } from "./parts.js?v=1b12564e81ef";
-import { SIGNS_OUT } from "./account.js?v=1b12564e81ef";
-import { copyOf } from "./keep.js?v=1b12564e81ef";
-import { parseWhen, sayWhen } from "./when.js?v=1b12564e81ef";
-import { DANGER, LINK, TEXT_SIZES } from "./look/look.js?v=1b12564e81ef";
-import { UNBLOCKS } from "./safety.js?v=1b12564e81ef";
-import { describePhone } from "./phone.js?v=1b12564e81ef";
+import { Controller, Phrase, Themes } from "./gd_chime/gd_chime.js?v=2571670b7e3b";
+import { few, heading, notice, problem } from "./parts.js?v=2571670b7e3b";
+import { AUDIENCES, CARD_PARTS, Weave, withKind, withoutKind } from "./weave.js?v=2571670b7e3b";
+import { dotOf } from "./parts.js?v=2571670b7e3b";
+import { SIGNS_OUT } from "./account.js?v=2571670b7e3b";
+import { copyOf } from "./keep.js?v=2571670b7e3b";
+import { parseWhen, sayWhen } from "./when.js?v=2571670b7e3b";
+import { DANGER, LINK, TEXT_SIZES } from "./look/look.js?v=2571670b7e3b";
+import { UNBLOCKS } from "./safety.js?v=2571670b7e3b";
+import { describePhone } from "./phone.js?v=2571670b7e3b";
 
 export const YOU = "you";
 

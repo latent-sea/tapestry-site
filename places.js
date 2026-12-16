@@ -2,15 +2,15 @@
 // a town - each with everything at it. Others see a place of the member's
 // only through something at it that they see.
 
-import { Controller, Driver, Phrase, Themes, Ui } from "./gd_chime/gd_chime.js?v=1b12564e81ef";
-import { few, handOn, heading, notice, problem } from "./parts.js?v=1b12564e81ef";
-import { ADDS_MEMORY, EDIT } from "./editor.js?v=1b12564e81ef";
-import { CARD, DANGER, LINK } from "./look/look.js?v=1b12564e81ef";
-import { describeMerge } from "./asking.js?v=1b12564e81ef";
-import { addressOf } from "./weave.js?v=1b12564e81ef";
-import { findOnMap } from "./placemap.js?v=1b12564e81ef";
-import { memoryDots } from "./memorymap.js?v=1b12564e81ef";
-import { REPORTS, describeReporting } from "./safety.js?v=1b12564e81ef";
+import { Controller, Driver, Phrase, Themes, Ui } from "./gd_chime/gd_chime.js?v=2571670b7e3b";
+import { few, handOn, heading, notice, problem } from "./parts.js?v=2571670b7e3b";
+import { ADDS_MEMORY, EDIT } from "./editor.js?v=2571670b7e3b";
+import { CARD, DANGER, LINK } from "./look/look.js?v=2571670b7e3b";
+import { describeMerge } from "./asking.js?v=2571670b7e3b";
+import { addressOf } from "./weave.js?v=2571670b7e3b";
+import { findOnMap } from "./placemap.js?v=2571670b7e3b";
+import { memoryDots } from "./memorymap.js?v=2571670b7e3b";
+import { REPORTS, describeReporting } from "./safety.js?v=2571670b7e3b";
 
 // a place's address, part by part, each as a letter has it: every one may be left empty
 const ADDRESS = [["street", "Street", "12 Elm Street", "street-address"], ["street_2", "Second line", "Flat 2", "address-line2"],

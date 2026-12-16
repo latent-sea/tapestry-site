@@ -12,14 +12,14 @@
 // - Pictures, on a memory: chosen from the device, shown at once, kept once
 //   the memory is saved.
 
-import { Controller, Driver, Phrase, Themes } from "./gd_chime/gd_chime.js?v=1b12564e81ef";
-import { EXAMPLES, clockOf, columnsOf, parseSpan, sayWhen, saySpan, within } from "./when.js?v=1b12564e81ef";
-import { spanOfDays, takenFrom } from "./photo_date.js?v=1b12564e81ef";
-import { AUDIENCES, periodsOf, timeOf, withKind } from "./weave.js?v=1b12564e81ef";
-import { chooser, dotOf, few, heading, notice, problem } from "./parts.js?v=1b12564e81ef";
-import { MOST as MOST_LINKS, linkOf, siteOf, youTubeId } from "./links.js?v=1b12564e81ef";
-import { DANGER, LINK } from "./look/look.js?v=1b12564e81ef";
-import { questionOf } from "./prompts.js?v=1b12564e81ef";
+import { Controller, Driver, Phrase, Themes } from "./gd_chime/gd_chime.js?v=2571670b7e3b";
+import { EXAMPLES, clockOf, columnsOf, parseSpan, sayWhen, saySpan, within } from "./when.js?v=2571670b7e3b";
+import { spanOfDays, takenFrom } from "./photo_date.js?v=2571670b7e3b";
+import { AUDIENCES, periodsOf, timeOf, withKind } from "./weave.js?v=2571670b7e3b";
+import { chooser, dotOf, few, heading, notice, problem } from "./parts.js?v=2571670b7e3b";
+import { MOST as MOST_LINKS, linkOf, siteOf, youTubeId } from "./links.js?v=2571670b7e3b";
+import { DANGER, LINK } from "./look/look.js?v=2571670b7e3b";
+import { questionOf } from "./prompts.js?v=2571670b7e3b";
 
 export const EDIT = "edit";
 

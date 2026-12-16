@@ -2,8 +2,8 @@
 // chooser (type to find, press to pick, or add what was typed), and the
 // little rows of names.
 
-import { Controller, Phrase, Themes } from "./gd_chime/gd_chime.js?v=1b12564e81ef";
-import { LINK } from "./look/look.js?v=1b12564e81ef";
+import { Controller, Phrase, Themes } from "./gd_chime/gd_chime.js?v=2571670b7e3b";
+import { LINK } from "./look/look.js?v=2571670b7e3b";
 
 /** A thread's mark: a dot in its colour, as a picture, since a colour is the thread's own. */
 export function dotOf(colour) {

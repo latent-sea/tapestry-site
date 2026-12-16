@@ -4,11 +4,11 @@
 // yet - no birthday, no memory - until they finish or skip it; then never
 // again on that device. Its address (#welcome) opens it again any time.
 
-import { Controller, Phrase } from "./gd_chime/gd_chime.js?v=1b12564e81ef";
-import { LINK } from "./look/look.js?v=1b12564e81ef";
-import { notice, problem } from "./parts.js?v=1b12564e81ef";
-import { birthdayOf } from "./you.js?v=1b12564e81ef";
-import { columnsOf, parseSpan } from "./when.js?v=1b12564e81ef";
+import { Controller, Phrase } from "./gd_chime/gd_chime.js?v=2571670b7e3b";
+import { LINK } from "./look/look.js?v=2571670b7e3b";
+import { notice, problem } from "./parts.js?v=2571670b7e3b";
+import { birthdayOf } from "./you.js?v=2571670b7e3b";
+import { columnsOf, parseSpan } from "./when.js?v=2571670b7e3b";
 
 export const WELCOME = "welcome";
 export const SETS_BIRTHDAY = "sets_my_birthday_on_the_welcome";

@@ -4,10 +4,10 @@
 // turn; an admin sees everyone's, replies, and says where each stands. Each
 // side is told of the other's in Notices.
 
-import { Controller, Phrase, Themes } from "./gd_chime/gd_chime.js?v=1b12564e81ef";
-import { CARD, LINK } from "./look/look.js?v=1b12564e81ef";
-import { heading, notice, problem } from "./parts.js?v=1b12564e81ef";
-import { sayAgo } from "./notices.js?v=1b12564e81ef";
+import { Controller, Phrase, Themes } from "./gd_chime/gd_chime.js?v=2571670b7e3b";
+import { CARD, LINK } from "./look/look.js?v=2571670b7e3b";
+import { heading, notice, problem } from "./parts.js?v=2571670b7e3b";
+import { sayAgo } from "./notices.js?v=2571670b7e3b";
 
 export const FEEDBACK = "feedback";
 export const FEEDBACK_ITEM = "feedback_item"; // one, with its replies: its id the parameter

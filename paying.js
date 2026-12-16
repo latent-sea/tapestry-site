@@ -6,9 +6,9 @@
 // confirms it with the store - it alone holds the stores' keys - and then
 // the member is on the paid plan, everywhere.
 
-import { Controller, Phrase } from "./gd_chime/gd_chime.js?v=1b12564e81ef";
-import { ACTION } from "./look/look.js?v=1b12564e81ef";
-import { heading, notice, problem } from "./parts.js?v=1b12564e81ef";
+import { Controller, Phrase } from "./gd_chime/gd_chime.js?v=2571670b7e3b";
+import { ACTION } from "./look/look.js?v=2571670b7e3b";
+import { heading, notice, problem } from "./parts.js?v=2571670b7e3b";
 
 export const PAID = "paid";
 export const GOES_PAID = "goes_paid";

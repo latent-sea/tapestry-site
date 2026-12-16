@@ -9,12 +9,12 @@
 // is on both threads. Circles are the member's own groups of people, to let
 // in or keep out at once.
 
-import { Controller, Driver, Phrase, Themes } from "./gd_chime/gd_chime.js?v=1b12564e81ef";
-import { few, handOn, heading, mark, notice, problem } from "./parts.js?v=1b12564e81ef";
-import { CARD, DANGER, LINK } from "./look/look.js?v=1b12564e81ef";
-import { describeIsThisYou } from "./asking.js?v=1b12564e81ef";
-import { ADDS_MEMORY, EDIT } from "./editor.js?v=1b12564e81ef";
-import { parseWhen, sayWhen } from "./when.js?v=1b12564e81ef";
+import { Controller, Driver, Phrase, Themes } from "./gd_chime/gd_chime.js?v=2571670b7e3b";
+import { few, handOn, heading, mark, notice, problem } from "./parts.js?v=2571670b7e3b";
+import { CARD, DANGER, LINK } from "./look/look.js?v=2571670b7e3b";
+import { describeIsThisYou } from "./asking.js?v=2571670b7e3b";
+import { ADDS_MEMORY, EDIT } from "./editor.js?v=2571670b7e3b";
+import { parseWhen, sayWhen } from "./when.js?v=2571670b7e3b";
 
 export const PEOPLE = "people";
 export const PERSON = "person";

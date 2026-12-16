@@ -2,9 +2,9 @@
 // waits for their answer (backend.sql, "notices"). Its tab counts what they
 // haven't seen and what waits for them; opened, what was new is seen.
 
-import { Controller, Phrase } from "./gd_chime/gd_chime.js?v=1b12564e81ef";
-import { CARD } from "./look/look.js?v=1b12564e81ef";
-import { describeAsked } from "./asking.js?v=1b12564e81ef";
+import { Controller, Phrase } from "./gd_chime/gd_chime.js?v=2571670b7e3b";
+import { CARD } from "./look/look.js?v=2571670b7e3b";
+import { describeAsked } from "./asking.js?v=2571670b7e3b";
 
 export const NOTICES = "notices";
 export const OPENS_NOTICE = "opens_what_a_notice_is_of";

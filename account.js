@@ -6,8 +6,8 @@
 // (loom.visible) into the Weave every screen reads, and loaded again after
 // every change and whenever the page comes back into sight.
 
-import { Controller, Phrase } from "./gd_chime/gd_chime.js?v=1b12564e81ef";
-import { Weave } from "./weave.js?v=1b12564e81ef";
+import { Controller, Phrase } from "./gd_chime/gd_chime.js?v=2571670b7e3b";
+import { Weave } from "./weave.js?v=2571670b7e3b";
 
 export const SIGNS_OUT = "signs_out";
 export const SETS_JOIN_NAME = "sets_the_name_to_join_under";

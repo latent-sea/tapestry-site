@@ -11,7 +11,7 @@
 // Which questions were answered is kept on the device (an answered question
 // is not asked there again).
 
-import { Controller } from "./gd_chime/gd_chime.js?v=1b12564e81ef";
+import { Controller } from "./gd_chime/gd_chime.js?v=2571670b7e3b";
 
 const ANSWERED_KEPT = "tapestry_answered";
 

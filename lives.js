@@ -10,8 +10,8 @@
 // up and down) or in space (3D: time along, each life free in the other
 // two). Plain data in, plain data out, tested by tests/test_lives.mjs.
 
-import { lastDayOf } from "./when.js?v=1b12564e81ef";
-import { yearsOf } from "./woven.js?v=1b12564e81ef";
+import { lastDayOf } from "./when.js?v=2571670b7e3b";
+import { yearsOf } from "./woven.js?v=2571670b7e3b";
 
 export const GREY = "#7d869c";
 const FADE = 2; // years a line fades in over, before the first thing with someone whose birth isn't known

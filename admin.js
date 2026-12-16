@@ -10,11 +10,11 @@
 // the platform, which asks for the open portal itself: nothing here decides
 // who may see what.
 
-import { Controller, Phrase } from "./gd_chime/gd_chime.js?v=1b12564e81ef";
-import { heading, notice, problem } from "./parts.js?v=1b12564e81ef";
-import { CARD, DANGER, LINK } from "./look/look.js?v=1b12564e81ef";
-import { HOW_TO_INVITE } from "./people.js?v=1b12564e81ef";
-import { sayAgo } from "./notices.js?v=1b12564e81ef";
+import { Controller, Phrase } from "./gd_chime/gd_chime.js?v=2571670b7e3b";
+import { heading, notice, problem } from "./parts.js?v=2571670b7e3b";
+import { CARD, DANGER, LINK } from "./look/look.js?v=2571670b7e3b";
+import { HOW_TO_INVITE } from "./people.js?v=2571670b7e3b";
+import { sayAgo } from "./notices.js?v=2571670b7e3b";
 
 export const ADMIN = "admin";
 

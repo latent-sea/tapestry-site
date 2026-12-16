@@ -5,9 +5,9 @@
 // screen draws it (memorymap.js), nothing opening; asked again whenever the page is
 // looked at again, so it is as the member's memories are now.
 
-import { Backend } from "./backend/backend.js?v=1b12564e81ef";
-import { KEY, PLATFORM } from "./loom.js?v=1b12564e81ef";
-import { MemoryMap, sharedDots } from "./memorymap.js?v=1b12564e81ef";
+import { Backend } from "./backend/backend.js?v=2571670b7e3b";
+import { KEY, PLATFORM } from "./loom.js?v=2571670b7e3b";
+import { MemoryMap, sharedDots } from "./memorymap.js?v=2571670b7e3b";
 
 // no one's session: the platform's publishable key alone
 const backend = new Backend(PLATFORM, KEY, { keptIn: "tapestry_shared_map" });

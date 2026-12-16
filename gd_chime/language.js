@@ -14,11 +14,11 @@
 // as [one, other]. The language on to begin with is the nearest the browser
 // asks for, else English.
 
-import { Chimes } from "./chimes.js?v=1b12564e81ef";
-import { Controller } from "./controller.js?v=1b12564e81ef";
-import { OwnBell } from "./own_bell.js?v=1b12564e81ef";
-import { Phrase } from "./phrase.js?v=1b12564e81ef";
-import { Reads } from "./reads.js?v=1b12564e81ef";
+import { Chimes } from "./chimes.js?v=2571670b7e3b";
+import { Controller } from "./controller.js?v=2571670b7e3b";
+import { OwnBell } from "./own_bell.js?v=2571670b7e3b";
+import { Phrase } from "./phrase.js?v=2571670b7e3b";
+import { Reads } from "./reads.js?v=2571670b7e3b";
 
 const ON = "language_on";
 const catalogues = new Map(); // language -> {english: words}
